@@ -1,0 +1,14 @@
+'''
+first = 10      # integer (int)
+second = 3.14   # float
+third = "name"  # string (str)
+forth = True    # boolean (bool)
+
+name = input("Введите своё имя: ")
+print(f"Привет, {name}!") # форматированная строка
+print("Привет ", name, "!", sep = "")
+print(f"{2+2}")
+
+other_var = f"name {2 + 2}"
+print(other_var)
+'''

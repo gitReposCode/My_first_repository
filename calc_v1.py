@@ -1,0 +1,7 @@
+num_1 = int(input("Введите 1-ое число: "))
+num_2 = int(input("Введите 2-ое число: "))
+print(f"{num_1} + {num_2} = {num_1 + num_2}")
+print(f"{num_1} - {num_2} = {num_1 - num_2}")
+print(f"{num_1} * {num_2} = {num_1 * num_2}")
+print(f"{num_1} / {num_2} = {num_1 / num_2}")
+print(f"{num_1} ^ {num_2} = {num_1 ** num_2}")
